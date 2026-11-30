@@ -1,0 +1,33 @@
+﻿review_id,left_id,right_id,near_duplicate,note
+P01,1206559987915319,1235155566907077,false,Đường ngang cạnh tòa bảng đỏ khác mặt phố có cần đèn ngang và cửa hàng nệm.
+P02,299301278305552,784656094217949,false,Khung dọc ray và tường vàng khác khung đường ô tô dưới cột chữ Y.
+P03,274855957668198,500821397760466,false,Ô lưới vàng và cầu cong khác trục phố dải phân cách với tòa kính xanh.
+P04,1235155566907077,155070903290907,false,Trục nhà phố có cột đèn ngang khác nút dưới cầu viền vàng.
+P05,299301278305552,957961068362494,false,Ray tách nhánh khác vỉa hè lát gạch và cụm biển hiệu neon.
+P06,1046312914134072,274855957668198,false,Một góc nhìn giữa hai vách dốc bê tông; góc kia giữa giao lộ trống có ô lưới vàng.
+P07,299301278305552,320317912893812,false,Nhà vàng sát ray khác đảo cây và hàng rào lưới ở giao lộ rộng.
+P08,1235155566907077,519351952584954,false,Đường ray khác ngã tư có vạch qua đường và đèn đứng.
+P09,1312892870255250,1403797509971008,false,"Cặp cao ốc và đảo góc khác trục cây rợp hai bên, có vạch đi bộ ngang."
+P10,502920794184478,747239815969840,false,Cầu ngang có lề đỏ trắng khác nút công trường và tháp cao bên trái.
+P11,2866829353560672,500821397760466,false,Giao lộ ngang có vạch lớn khác hành lang phố với rào kim loại.
+P12,668897882706949,739238942218461,false,SUV nhìn ngang trước cao ốc khác làn xe trước mái sảnh.
+P13,502920794184478,784656094217949,false,Cầu chạy ngang khung khác tuyến dọc dưới dãy cột chữ Y.
+P14,320317912893812,747239815969840,false,Đảo cây cạnh hàng rào lưới khác ngã giao công trường có dãy nhà cao bên trái.
+P15,1158449176079536,3494181650876677,false,Cần cẩu và biển tam giác khác cầu vượt và cột giàn thép; xe chụp có nắp ca-pô giống nhau.
+P16,1148150932327801,202960758309866,false,Góc trước dãy công trình và vạch nứt khác góc công viên có bồn cây.
+P17,1824750048442910,828660131388481,false,Cửa hiệu ở đường ngang và dấu chữ X khác giao lộ có công viên.
+P18,139537481464562,864194320798046,false,Cột VietBank ở ngã tư khác phố có dây điện chéo và dãy biển bên phải.
+P19,1312892870255250,299301278305552,false,Cặp cao ốc và đảo góc khác nhà vàng cạnh dãy ray.
+P20,274855957668198,2866829353560672,false,Ô lưới vàng và cầu cong khác vạch đi bộ dài trước dãy nhà phố.
+P21,257665886093373,375599783816683,false,Đường nhìn dọc trục có xe buýt khác góc ngang cạnh trụ quảng cáo.
+P22,1184111095351335,519351952584954,false,Mái đỏ trạm xăng và đèn ngang khác tòa nhà hẹp và đèn đứng.
+P23,299301278305552,321324326005765,false,Đoạn ray hướng thẳng khác góc ngang có vạch qua đường và tường gạch.
+P24,1824750048442910,299301278305552,false,Đường ngang nhìn ra cửa hiệu khác ảnh nhìn xuôi theo dải ray.
+P25,257665886093373,828660131388481,false,"Công viên có thể là cùng nút, song khung nhìn ngang vào bồn cây đổi bố cục rõ so với nhìn dọc dòng xe dưới cần đèn."
+P26,519351952584954,864194320798046,false,Nút có đèn đứng và nhà hẹp trang trí khác tuyến cửa hiệu chằng dây.
+P27,321324326005765,502920794184478,false,Lề vạch đi bộ trước tường gạch khác nút có cầu vượt ngang.
+P28,1403797509971008,515196432818075,false,Đường cây rợp có làn rộng khác giao lộ sát cửa hiệu và chùm dây điện.
+P29,1235155566907077,1394464481833205,false,Cần đèn ngang ở giao lộ thoáng khác trục hẹp cạnh cầu thang đi bộ.
+P30,5915167925167954,668897882706949,false,Dãy nhà trắng thấp và trục rộng khác góc sát SUV cạnh hai cao ốc trắng.
+P31,1206559987915319,1394464481833205,false,Đường ngang biển đỏ và đèn chữ X khác trục dưới chân cầu thang bộ.
+P32,207024864378358,500821397760466,false,Trục rợp cây nhiều ô tô đỗ khác trục mở có hàng rào và mặt đứng kính.

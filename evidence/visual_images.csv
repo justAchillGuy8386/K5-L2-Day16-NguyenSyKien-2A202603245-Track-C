@@ -1,0 +1,39 @@
+﻿review_id,sample_id,scene_id,scene_type,verified,hard_reason,roi,note
+V01,864194320798046,S01,pho_dia_phuong,false,,,Mặt phố có dây điện chéo và dãy cửa hiệu sát đường. Hai xe máy đi cùng hướng tách được đường viền.
+V02,1403797509971008,S02,truc_do_thi,true,Tối hoặc lóa làm mất biên,"54,67,88,91",Trục có vạch sang đường và tán cây lớn bên phải. Bánh và khung xe đạp gần ô tô chìm một phần trong bóng cây.
+V03,1824750048442910,S03,duong_sat,true,Che khuất đáng kể,"5,49,58,97",Đường ngang có biển chữ X và cửa hiệu góc màu đỏ. Người đi xe máy che phần thân bên phải của ô tô bạc; phần dưới xe máy cũng khuất qua kính.
+V04,3494181650876677,S04,nut_giao_lon,false,,,"Nút cầu vượt cạnh cột điện giàn thép và khối nhà mái xanh, khớp V10. Hai xe máy trước vạch nhận dạng được; không tính xe ở mép ảnh."
+V05,828660131388481,S05,nut_giao_lon,true,Che khuất đáng kể,"37,62,79,98","Ngã giao cạnh công viên có lối dạo và tán cây già, cùng chuỗi chụp với V28 cách khoảng 9 giây. Xe máy ở mép phải cụm trung tâm che phần dưới người và xe kế bên."
+V06,1206559987915319,S06,duong_sat,false,,,Đường ngang có đèn đỏ dạng hai mắt và tòa nhà bảng đỏ trên Giải Phóng. Người lái xe chở thùng xanh vẫn thấy rõ phần chính; không tính mờ khuôn mặt hoặc xe sát mép.
+V07,274855957668198,S07,nut_giao_lon,false,,,"Nút rộng có ô lưới vàng, cầu cong và cụm dải phân cách trắng đen. Khung hơi sáng nhưng xe ô tô băng ngang vẫn tách được biên."
+V08,168846231799436,S08,nut_giao_nho,false,,,"Đường cạnh cây lớn có cờ đỏ, cổng hàng rào và đèn bên phải. Xe máy ở giữa ảnh có biên rõ."
+V09,1235155566907077,S09,nut_giao_lon,false,,,Ngã giao lớn có bảng chăn đệm và cụm đèn ngang màu xanh. Tín hiệu gần nhất nhìn rõ khi phóng.
+V10,565742851483153,S04,nut_giao_lon,true,Che khuất đáng kể,"52,61,94,84","Cùng cột điện giàn thép, khối nhà thấp mái xanh và đường trên cao với V04. Dải bê tông che phần lớn nửa dưới xe buýt chạy ngang ở bên phải."
+V11,500821397760466,S11,truc_do_thi,false,,,"Trục phố có dải phân cách kim loại và mặt kính xanh cao. Kiểm crop, hai xe máy chính cạnh taxi vẫn phân tách được."
+V12,321324326005765,S12,nut_giao_nho,true,Tối hoặc lóa làm mất biên,"1,44,33,92",Vạch sang đường cạnh tường gạch và cột đèn người đi bộ. Bánh sau và vùng hai bánh xe máy phía trái chìm vào mặt đường tối.
+V13,5915167925167954,S13,nut_giao_lon,true,Mờ chuyển động hoặc mất nét,"56,32,83,68","Giao lộ rộng với dãy nhà trắng đồng dạng. Hai xe máy băng qua bên phải có biên bánh, hông và người nhòe, ngoài vùng làm mờ biển số."
+V14,1312892870255250,S14,nut_giao_lon,false,,,Giao lộ cạnh đảo cây và cặp cao ốc mặt đứng ô vuông. Người qua đường cạnh bồn cây vẫn nhìn được đường viền khi xem khung.
+V15,502920794184478,S15,nut_giao_lon,true,Tối hoặc lóa làm mất biên,"37,57,76,85",Nút dưới cầu ngang và lề sơn đỏ trắng. Xe máy trung cảnh dưới cầu bị bóng tối làm chìm phần bánh và đường viền vào nền.
+V16,1184111095351335,S16,nut_giao_nho,true,Che khuất đáng kể,"12,54,59,99",Ngã giao cạnh mái trạm xăng đỏ. Xe và người áo trắng ngay trước người áo đỏ bị che phần thân dưới bởi xe gần.
+V17,1148150932327801,S17,nut_giao_nho,false,,,"Nút có xe SUV bạc băng ngang, hậu cảnh là khối nhà xanh nhạt sau hàng cây. SUV chính rõ; không tính ô tô cắt mép khung."
+V18,227012712528443,S18,nut_giao_nho,true,Che khuất đáng kể,"2,27,32,72",Mái che cong bám theo vỉa hè cạnh nút giao. Người áo đỏ làm khuất phần thân và chân của người cầm lái áo sáng phía trước.
+V19,320317912893812,S19,nut_giao_lon,true,Mờ chuyển động hoặc mất nét,"47,36,85,66","Đảo cây, hàng rào lưới và cụm đèn ngang ở giao lộ rộng. Xe máy bên trái đảo cây có biên kéo nhòe cả ở thân và bánh."
+V20,257665886093373,S20,truc_do_thi,true,Che khuất đáng kể,"29,57,80,99","Trục nhà phố với cột camera gập phía trái và xe buýt xanh. Trong cụm xe máy bên phải, người đội mũ ngay trước xe gần bị che thân dưới và phần xe."
+V21,155070903290907,S21,nut_giao_lon,true,Che khuất đáng kể,"4,56,64,91",Cầu ngang viền vàng và dãy cửa hàng ngay dưới. Các xe xếp trước vạch che phần thân dưới và bánh một xe trong cụm bên trái.
+V22,375599783816683,S22,nut_giao_nho,true,Mờ chuyển động hoặc mất nét,"5,38,64,82","Nút giao cạnh biển hiệu cam đỏ và trụ quảng cáo. Xe máy nền bên trái bị kéo nhòe ở vùng thân và bánh, ngoài vùng làm mờ mặt."
+V23,207024864378358,S23,truc_do_thi,false,,,"Đường phố có tán cây tạo vòm và cụm ô tô đỗ bên phải. Xe máy giữa đường còn thấy hông và bánh, bỏ qua các vùng che thông tin nhận dạng."
+V24,1158449176079536,S24,nut_giao_lon,true,Che khuất đáng kể,"1,39,69,96",Nút có biển tam giác và xe bán tải trắng bên phải. Người ngồi sau mang ba lô che phần lớn thân và tay của người cầm lái cùng xe.
+V25,515196432818075,S25,nut_giao_nho,false,,,"Nút phố thương mại, nhiều dây điện, đèn ngang màu đỏ. Người sang đường và hai xe dừng đèn có biên nhìn rõ khi phóng."
+V26,519351952584954,S26,nut_giao_nho,false,,,"Góc phố có nhà hẹp trang trí ở giữa, đèn đứng và vạch qua đường bên phải. Xe gần nhìn được đường viền chính."
+V27,2866829353560672,S27,nut_giao_lon,true,Mờ chuyển động hoặc mất nét,"2,40,51,96","Giao lộ rộng cạnh dãy nhà có mái trang trí và các vạch lớn. Xe đỏ băng ngang nhòe cả thân và bánh, người lái cũng nhòe ở chân."
+V28,202960758309866,S05,nut_giao_lon,false,,,Góc ngang vào công viên thấy bồn cây và đèn đỏ. Cùng chuỗi gần V05; đổi hướng nhìn và có xe bán tải chiếm khung. Bán tải vẫn thấy biên chính ngoài phần cắt khung.
+V29,784656094217949,S29,truc_do_thi,true,Che khuất đáng kể,"8,48,72,83",Trục phố ngay dưới dầm trên cao với cột chữ Y và chậu cây trắng. Cụm xe sát cột che phần thân dưới của ít nhất một xe máy phía sau.
+V30,957961068362494,S30,pho_dia_phuong,true,Mờ chuyển động hoặc mất nét,"46,23,98,75","Phố cửa hàng khóa cạnh vỉa hè lát gạch và đèn biển hiệu. Qua kính, mờ dạng màn làm nhòe biên các xe máy sát gốc cây bên phải."
+V31,739238942218461,S31,tiep_can_nha_ga,true,Che khuất đáng kể,"70,37,99,81","Làn đón trả cạnh mái thép và chữ ga đến. Người đứng bên phải chỉ còn đầu và một phần vai, phần thân còn lại bị SUV trắng phía trước che."
+V32,747239815969840,S32,nut_giao_lon,true,Che khuất đáng kể,"10,52,83,95",Nút cạnh tòa góc cao và dây công trường. Nhóm xe máy giữa hai ô tô che phần dưới xe và người ở trung cảnh.
+V33,668897882706949,S33,nut_giao_lon,true,Che khuất đáng kể,"58,33,100,86",Nút có hai cao ốc trắng và SUV chiếm tiền cảnh. Phần dưới xe máy sau mũi SUV bị che bởi SUV ở tiền cảnh.
+V34,139537481464562,S34,nut_giao_nho,false,,,"Ngã tư có bảng VietBank và mặt phố đổ bóng. Hai xe máy băng ngang tách rõ, bỏ qua làm mờ khuôn mặt."
+V35,1394464481833205,S35,truc_do_thi,true,Tối hoặc lóa làm mất biên,"48,43,99,98",Trục có cầu thang bộ bên phải. Bánh và đuôi xe máy cạnh lan can hòa vào nền tối do ngược sáng.
+V36,1046312914134072,S36,duong_lon_it_do_thi,true,Đèn rất nhỏ,"12,59,55,89","Đường dốc thấp giữa hai vách bê tông. Đèn đỏ nhận ra khi phóng, hộp đèn chính chỉ khoảng 20–30 px trên 1.540 px chiều cao ảnh."
+V37,299301278305552,S37,duong_sat,false,,,"Góc nhìn dọc đường ray, có nhà vàng và nhiều nhánh ray. Không thấy xe, người hoặc đèn giao thông đường bộ đủ căn cứ để tính ảnh khó."
+V38,807495576810117,S38,nut_giao_nho,true,Mờ chuyển động hoặc mất nét,"8,44,58,82","Góc phố có vạch trắng xòe quạt và hàng cây. Xe đỏ băng ngang nhòe từ bánh đến thân, còn xe đỗ phía sau giữ nét."
