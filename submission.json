@@ -1,23 +1,23 @@
 {
   "schema": "day16-codex-v1",
-  "group_id": "",
+  "group_id": "2A202603101",
   "track": "C",
-  "status": "draft",
+  "status": "completed",
   "protocol": {
-    "pool": "",
+    "pool": "Mapillary Việt Nam, mapillary_vn.zip (SHA-256 2aaa92ecb6dfdad41677133df20a88037e5e518fb71f69aa7ff6b7bbbce0dbfd), 400 JPEG đã kiểm quyền",
     "evaluation_unit": "image",
     "baseline": {
-      "name": "",
-      "seed": null
+      "name": "Ngẫu nhiên đều không hoàn lại",
+      "seed": 16
     },
     "proposed": {
-      "name": "",
-      "seed": null
+      "name": "CLIP ViT-B/32, K-Means 20 cụm, ưu tiên tín hiệu ảnh khó, lọc pHash",
+      "seed": 16
     },
-    "split_rule": "",
-    "verification_rule": "",
-    "k": 15,
-    "pair_review_rule": "",
-    "hard_sample_rule": ""
+    "split_rule": "Hai phương pháp dùng đúng 400 ảnh role=pool. Không dùng nhãn Hackathon. Khóa hai danh sách trước khi kiểm, cho phép giao ảnh và dùng cùng phiếu cho cùng ID.",
+    "verification_rule": "Codex xem từng ảnh đã khóa theo mã trộn không hiện phương pháp và điểm gợi ý. Nhóm cảnh dựa trên mốc tĩnh và vị trí tương đối. Báo unknown riêng. Một lượt rà ảnh, chưa đo độ đồng thuận liên chấm.",
+    "k": 20,
+    "pair_review_rule": "Tính Hamming pHash 64 bit cho 190 cặp mỗi tập, gắn cờ ≤8 bit. Xem bằng mắt tối thiểu 16 cặp có Hamming thấp nhất mỗi tập, tăng cùng hạn mức nếu tập nào có nhiều cặp bị gắn cờ hơn. Nhìn bố cục và mốc tĩnh, cùng cảnh có thể khác góc.",
+    "hard_sample_rule": "Đối tượng xe/người trực tiếp tham gia giao thông bị che đáng kể ở tiền hoặc trung cảnh, đèn giao thông rất nhỏ còn nhận dạng được, hoặc mờ/tối/lóa làm mất ranh giới đối tượng. Kiểm ảnh gốc hoặc phóng vùng cần xác minh, mỗi ảnh chỉ tính một lần."
   }
 }
