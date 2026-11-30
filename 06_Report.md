@@ -50,7 +50,7 @@ Hai danh sách có 2 ảnh chung (V17 và V29), nên phiếu ảnh có 38 ID. Tr
 
 Khoảng cách pHash nhỏ nhất là 18 bit ở đối chứng và 16 bit ở tập đa dạng. Cả hai đều có 0 cặp qua ngưỡng 4, 6, 8, 10 và 12. Bốn cặp có khoảng cách tối thiểu (hai cặp mỗi tập) đã được xem và khác cảnh hoặc khác bố cục. Khi lấy lại 20 ảnh ngẫu nhiên với 200 seed, 188/200 lượt có 0 cặp qua ngưỡng 8 và 12/200 lượt có 1 cặp. Đối chứng seed 16 nằm trong trường hợp phổ biến của kho này. [200 lượt chọn ngẫu nhiên](evidence/random_phash_200_seeds.csv).
 
-![So sánh số nhóm cảnh, cặp ảnh và ca khó](05_Visualizations/01_So_sanh.png)
+![So sánh số nhóm cảnh, cặp ảnh và ca khó](05_Visualizations/01_So_sanh.jpg)
 
 ### Phiếu kiểm trực quan
 
@@ -101,7 +101,7 @@ Nhóm gồm 5 thành viên phối hợp chặt chẽ trong toàn bộ quy trình
 - **Bùi Quang Huy (2A202603201):**
   - Xây dựng tiêu chí thẩm định ảnh: định nghĩa thao tác kiểm chứng mẫu khó (vật thể bị che khuất >30%, mờ/tối/lóa, đèn tín hiệu nhỏ), xác định nhóm cảnh vật lý và cặp gần trùng.
   - Trực tiếp xem và lập phiếu kiểm chứng chéo 38 ảnh được chọn (`evidence/visual_images.csv`) và 32 cặp ảnh nghi vấn (`evidence/visual_pairs.csv`); tổng hợp số liệu vào `04_Evaluation.csv`, `evidence/selected.csv`, `evidence/pairs.csv`.
-  - Viết phần *Đối chứng và kết quả*, lập các biểu đồ trực quan hóa dữ liệu (`05_Visualizations/01_So_sanh.png`, `02_Loai_canh.png`).
+  - Viết phần *Đối chứng và kết quả*, lập các biểu đồ trực quan hóa dữ liệu (`05_Visualizations/01_So_sanh.jpg`, `02_Loai_canh.png`).
   - Demo: Trình bày bảng đối chứng kết quả (14/20 ca khó so với 10/20) và phân tích các cặp đối chiếu.
 
 - **Lê Ngọc Dũng (2A202603103):**
